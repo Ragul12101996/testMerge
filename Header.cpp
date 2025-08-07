@@ -7,4 +7,7 @@ char x = 'A';
 void fun()
 {
 	cout << "Inside fun()..";
+	cout << "Inside fun()..";
+	cout << "Inside fun()..";
+
 }
